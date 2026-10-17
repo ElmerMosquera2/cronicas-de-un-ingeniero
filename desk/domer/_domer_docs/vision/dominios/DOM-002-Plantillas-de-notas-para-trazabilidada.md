@@ -54,11 +54,11 @@ Reglas y restricciones
 ---
 tipo: adr
 id: ADR-XXX
-status: Propuesto          # Propuesto | Aceptado | Superado
+estado: Propuesto          # Propuesto | Aceptado | Superado
 fecha: YYYY-MM-DD
 vision_origen: VA-XXX
 dominio: "Nombre del pilar"  # obligatorio; enlaza al documento de Dominio si existe
-reemplaza: ADR-000
+reemplaza:
 superado_por:
 requisitos_derivados:
   - REQ-XXX
