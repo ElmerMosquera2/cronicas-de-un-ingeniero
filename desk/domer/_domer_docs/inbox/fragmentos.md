@@ -1,4 +1,4 @@
-Documento de producto, fase.
+> **Definicion propuesta:** Un fragmento es una unidad delimitada de comportamiento funcional del producto que agrupa los requisitos necesarios para garantizar una capacidad observable del sistema, desde una condición de entrada hasta una o varias condiciones de salida, sin prescribir su implementación técnica.
 
 La idea es representar componentes de valor llamamos fragmentos `fragment` en un formato extricto predefinido resumido.
 
