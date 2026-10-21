@@ -42,7 +42,7 @@ desarrollo del pilar.
 
 ```
 
-### 3 Fragmes (`03_fragmes/framer-x.md`)
+### 3 Fragmes (`02_fragmes/framer-x.md`)
 
 ```md
 
@@ -71,7 +71,7 @@ desarrollo del pilar.
 
 > [!WARNING]
 > Los fragmentos estan en beta, por lo tanto, aun se carece de la terminologia adecuada para expresarse sin usar un ejemplo. 
-### 4 Decisiones (`04_deciciones/adr-x.md`)
+### 4 Decisiones (`03_deciciones/adr-x.md`)
 
 ````md
 
@@ -125,7 +125,7 @@ Cada ADR resuelve **paradigma y tecnología en el mismo documento**: su cuerpo a
 
 [ToDo] Definir las plantillas faltantees
 
-### 5 Requisito (`02_tareas/req-x.md`)
+### 5 Requisito (`04_tareas/req-x.md`)
 
 ```req
 ```
