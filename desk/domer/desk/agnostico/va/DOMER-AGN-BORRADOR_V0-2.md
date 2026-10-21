@@ -51,7 +51,7 @@ CHANGELOG.md              # Estándar Git
 
 ### 1. Visión Activa (VA)
 
-Documento que articula el propósito central del proyecto: la pregunta de conocimiento que se persigue, el fenómeno que se quiere comprender o la solución que se desea construir.
+Documento que articula el propósito central del proyecto: la pregunta de conocimiento que se persigue, el fenómeno que se quiere comprender o la solución que se desea construir. Difiere de ser un documento de valores y se enfoca en una descripción simple e intutiva, sobre lo que se desea producir.
 
 ### 2. Dominios
 
