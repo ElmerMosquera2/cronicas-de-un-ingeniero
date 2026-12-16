@@ -9,7 +9,7 @@ estado: delimitacion
 > [!WARNING]
 > Estándar de Metadatos Propiedades Frontmatter OBLIGATORIO. 
 
-### 1 Visión Activa (`01_producto/Vision/va-x.md`)
+### 1 Visión Activa (`1-producto/Vision/va-x.md`)
 
 ```md
 

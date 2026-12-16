@@ -1,12 +1,4 @@
----
-tipo: gobernanza
-id: DOMER-AGNOSTICA
-Estado: Borrador
-version: 0.3
-fecha: 2026-10-01
-naturaleza: marco de gobernanza
----
-# DOMER Agnóstica
+# DOMER software
 
 ## 1. Definición
 
@@ -14,25 +6,25 @@ DOMER es un marco de gobernanza para productos.
 
 Su propósito es gobernar la evolución de un producto preservando el porqué su forma, mediante el principio de suficiencia.
 
-
-
 ---
 
-## 2. Área de trabajo
+## 2. Extrucura repositorio
 
 El área de trabajo de DOMER se centra en la carpeta docs segun la siguiente estructura:
 
 ```
 
 _docs_[nombre-proyecto]/
-├── inbox/                # Entradas a procesamiento, pre-planning
-├── vision/
-│   ├── dominios/         # Dominios de la visión
-│   └── va.md             # Visión Activa
-├── req/                  # Elementos de trabajo
-├── adr/                  # Decisiones de arquitectura
-├── test/                 # Validaciones de producto
-└── ciclos/               # Ciclos de planeación
+├── 0-inbox/                # Entradas a procesamiento, pre-planeacion
+├── 1-producto/
+│   ├── dominios/           # Dominios de la visión
+│   └── va.md               # Visión Activa
+|
+├── 2-framer/               # fragmentos de flujo de uso
+├── 3-req/                  # Elementos de trabajo
+├── 4-adr/                  # Decisiones de arquitectura
+├── 5-test/                 # Validaciones de producto
+└── 6-ciclos/               # Ciclos de planeación
 
 desk/                     # Mesa de trabajo
 build/                    # Productos formales (espacio de despliege)
@@ -44,14 +36,19 @@ CHANGELOG.md              # Estándar Git
 
 > Producir consiste en transformar una intención, una necesidad o una decisión en un resultado.
 
-> Gobernar consiste en conservar y relacionar las razones que permiten decidir cómo debe evolucionar ese resultado.
+> Gobernar consiste en conservar y relacionar las razones que permiten comprender el porque.
 
 ---
 # [DOMER] Estructura conceptual
 
 ### 1. Visión Activa (VA)
 
-Documento que articula el propósito central del proyecto: la pregunta de conocimiento que se persigue, el fenómeno que se quiere comprender o la solución que se desea construir. Difiere de ser un documento de valores y se enfoca en una descripción simple e intutiva, sobre lo que se desea producir.
+Documento que articula el propósito central del proyecto: la solución que se desea construir. Difiere de ser un documento de valores y se enfoca en una descripción simple e intutiva, sobre lo que se desea producir. Mediante la respuesta a los siguientes interrogantes:
+
+1. Que "necesidad" se desea suplir.
+2. Que producto
+	1. ¿Que es?: El producto que se pretende desarrollar para suplir la necesidad u ocurrencia.
+	2. ¿Como se funciona?: El software puede 
 
 ### 2. Dominios
 
